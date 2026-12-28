@@ -1,0 +1,26 @@
+@import "bootstrap/scss/bootstrap";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --nexus-bg: #0e1a2e;
+  --nexus-card: #1d304f;
+  --nexus-card-soft: #223b61;
+  --nexus-text: #e8f1ff;
+  --nexus-text-soft: #9eb4d4;
+  --nexus-cyan: #10d0ea;
+  --nexus-yellow: #ffce3b;
+  --nexus-red: #ff7078;
+  --nexus-green: #20dd7b;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text);
+}

@@ -1,0 +1,48 @@
+<div class="mobile-shell">
+  <div class="phone-notch"></div>
+
+  <header class="top-header">
+    <h1 class="brand"><span>NEX</span>US</h1>
+    <span class="account">{{ viewModel.accountName }}</span>
+  </header>
+
+  <section class="kpis">
+    <article class="kpi-card" *ngFor="let kpi of viewModel.kpis">
+      <strong class="kpi-value" [ngClass]="kpi.tone">{{ kpi.value }}</strong>
+      <span class="kpi-label">{{ kpi.label }}</span>
+    </article>
+  </section>
+
+  <section class="content-zone">
+    <h2 class="section-title">Mis DTs</h2>
+
+    <div class="search-box">
+      <i class="bi bi-search"></i>
+      <span>Buscar DT, cliente...</span>
+    </div>
+
+    <article class="dt-card" *ngFor="let dt of viewModel.dts">
+      <div class="dt-top-row">
+        <div class="dt-code-wrap">
+          <span class="dot" [ngClass]="dt.dotTone"></span>
+          <strong class="dt-code">{{ dt.code }}</strong>
+        </div>
+        <i class="bi bi-chevron-right"></i>
+      </div>
+      <p class="client">{{ dt.client }}</p>
+      <p class="status" [ngClass]="dt.statusTone">{{ dt.status }}</p>
+    </article>
+  </section>
+
+  <nav class="bottom-nav">
+    <button
+      class="nav-item"
+      type="button"
+      *ngFor="let item of viewModel.navItems"
+      [ngClass]="{ active: item.active }"
+    >
+      <span class="nav-dot"></span>
+      <span>{{ item.label }}</span>
+    </button>
+  </nav>
+</div>
