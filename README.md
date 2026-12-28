@@ -1,59 +1,75 @@
-# NexusDeliveryControlPoc
+# NEXUS Delivery Control POC (PWA)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.27.
+POC de frontend móvil para demo con cliente.
 
-## Development server
+## Alcance de esta iteración
 
-To start a local development server, run:
+- Pantalla única: **Mis DTs (home)**.
+- Datos **dummy locales** (sin consumo de APIs).
+- Aplicación **PWA** instalable en Android y iPhone.
+- Publicación en **Azure Static Web Apps** con CI/CD por GitHub Actions.
 
-```bash
-ng serve
-```
+## URL pública
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- https://green-bush-0cc3a380f.6.azurestaticapps.net
 
-## Code scaffolding
+## Requisitos
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Node.js 20+ (en este entorno se usó Node 22).
+- npm 10+.
+- Angular CLI 19.
+- Cuenta de Azure con permisos para Static Web Apps.
+- Cuenta de GitHub con permisos de repo/workflows.
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Ejecución local
 
 ```bash
-ng build
+npm install
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Abrir: `http://localhost:4200`
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Build de producción
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
+Salida: `dist/nexus-delivery-control-poc/browser`
 
-For end-to-end (e2e) testing, run:
+## Publicación en Azure (automática)
+
+La app ya está conectada a GitHub y desplegada con workflow:
+
+- `.github/workflows/azure-static-web-apps-green-bush-0cc3a380f.yml`
+
+Flujo:
+
+1. Hacer cambios en `main`.
+2. Push al repo.
+3. GitHub Actions construye y publica automáticamente.
+
+Ver ejecuciones:
 
 ```bash
-ng e2e
+gh run list --limit 10
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Instalación en Android (Chrome)
 
-## Additional Resources
+1. Abrir la URL pública en Chrome.
+2. Menú del navegador → **Instalar aplicación** / **Add to Home screen**.
+3. Confirmar instalación.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Instalación en iPhone (Safari)
+
+1. Abrir la URL pública en Safari.
+2. Botón **Compartir**.
+3. Seleccionar **Añadir a pantalla de inicio**.
+4. Confirmar.
+
+## Nota para demo
+
+- Esta POC no incluye autenticación, integración API ni operaciones transaccionales.
+- Es una validación visual/UX del home en dispositivos móviles.
