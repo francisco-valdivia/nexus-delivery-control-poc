@@ -1,0 +1,53 @@
+<div class="detail-shell">
+  <div class="phone-notch"></div>
+
+  <header class="detail-header">
+    <button class="back-btn" type="button" (click)="goBack()">
+      <i class="bi bi-chevron-left"></i>
+    </button>
+    <div class="title-wrap">
+      <h1>{{ detail.code }}</h1>
+      <p>{{ detail.client }}</p>
+    </div>
+    <span class="risk-tag">{{ detail.riskLabel }}</span>
+  </header>
+
+  <section class="eta-card">
+    <p class="eta-title">{{ detail.etaTitle }}</p>
+    <h2>{{ detail.etaDate }}</h2>
+    <span>{{ detail.etaMeta }}</span>
+  </section>
+
+  <section class="resume-grid">
+    <article>
+      <p>{{ detail.statusLabel }}</p>
+      <strong class="cyan">{{ detail.statusValue }}</strong>
+    </article>
+    <article>
+      <p>{{ detail.elapsedLabel }}</p>
+      <strong>{{ detail.elapsedValue }}</strong>
+    </article>
+    <article>
+      <p>{{ detail.boxesLabel }}</p>
+      <strong>{{ detail.boxesValue }}</strong>
+    </article>
+  </section>
+
+  <section class="quick-actions">
+    <h3>ACCIONES RÁPIDAS</h3>
+    <div class="actions-grid">
+      <button type="button" *ngFor="let action of detail.quickActions">{{ action.label }}</button>
+    </div>
+  </section>
+
+  <section class="last-movement">
+    <p>{{ detail.lastMovementLabel }}</p>
+    <div>
+      <span class="dot cyan-bg"></span>
+      <strong>{{ detail.lastMovementValue }}</strong>
+    </div>
+  </section>
+
+  <button class="cta" type="button">Actualizar estatus / ETA</button>
+  <button class="warn" type="button"><i class="bi bi-exclamation-triangle-fill"></i> Reportar incidencia</button>
+</div>

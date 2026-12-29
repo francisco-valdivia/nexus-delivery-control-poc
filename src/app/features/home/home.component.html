@@ -21,7 +21,7 @@
       <span>Buscar DT, cliente...</span>
     </div>
 
-    <article class="dt-card" *ngFor="let dt of viewModel.dts">
+    <article class="dt-card" *ngFor="let dt of viewModel.dts" (click)="goToDetail(dt.id)">
       <div class="dt-top-row">
         <div class="dt-code-wrap">
           <span class="dot" [ngClass]="dt.dotTone"></span>
