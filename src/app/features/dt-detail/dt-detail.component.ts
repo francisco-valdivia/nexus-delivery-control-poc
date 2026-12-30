@@ -25,4 +25,12 @@ export class DtDetailComponent {
   goBack(): void {
     this.router.navigate(['/']);
   }
+
+  goToQuickAction(route: string): void {
+    this.router.navigate(['/dts', this.detail.id, route]);
+  }
+
+  goToIncidence(): void {
+    this.router.navigate(['/dts', this.detail.id, 'incidence']);
+  }
 }

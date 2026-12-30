@@ -15,7 +15,23 @@ export class HomeComponent {
 
   readonly viewModel: HomeViewModel = HOME_DUMMY_DATA;
 
+  private readonly navRouteMap: Record<string, string> = {
+    reportes: '/reports',
+    maniobras: '/maneuvers',
+    docs: '/docs',
+    chat: '/chat'
+  };
+
   goToDetail(id: string): void {
     this.router.navigate(['/dts', id]);
+  }
+
+  goToModule(label: string): void {
+    const route = this.navRouteMap[label.toLowerCase()];
+    if (!route) {
+      return;
+    }
+
+    this.router.navigate([route]);
   }
 }

@@ -1,0 +1,137 @@
+.incidence-shell {
+  margin: 0 auto;
+  min-height: 100dvh;
+  max-width: 430px;
+  background: #15233b;
+  color: #e8f1ff;
+  padding: 1.2rem 1rem 1.4rem;
+}
+
+.phone-notch {
+  width: 120px;
+  height: 10px;
+  border-radius: 999px;
+  margin: 0.1rem auto 0.8rem;
+  background: #394a6c;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem;
+  align-items: start;
+
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 800;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+    color: #9eb4d4;
+    font-size: 1rem;
+  }
+}
+
+.back {
+  border: 0;
+  background: transparent;
+  color: #23d2ef;
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+.section-danger,
+.section-warning {
+  margin: 1rem 0 0.65rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.section-danger {
+  color: #ff6a78;
+}
+
+.section-warning {
+  color: #ffce3b;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.option-card {
+  background: #223b61;
+  border-radius: 10px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem;
+
+  input {
+    width: 20px;
+    height: 20px;
+    accent-color: #16cde8;
+  }
+
+  span {
+    font-size: 1rem;
+  }
+}
+
+.comments-block {
+  margin-top: 1rem;
+
+  h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 96px;
+    border: 0;
+    border-radius: 12px;
+    resize: none;
+    background: #223b61;
+    color: #d3e2f6;
+    padding: 0.9rem;
+    font-family: inherit;
+    font-size: 1rem;
+  }
+}
+
+.attachment {
+  margin-top: 0.65rem;
+  width: 100%;
+  min-height: 54px;
+  border-radius: 12px;
+  border: 2px dashed #526c92;
+  background: transparent;
+  color: #8fa4c5;
+  font-size: 1.2rem;
+}
+
+.send {
+  margin-top: 0.85rem;
+  width: 100%;
+  min-height: 62px;
+  border: 0;
+  border-radius: 12px;
+  background: #16cde8;
+  color: #03273d;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+@media (min-width: 431px) {
+  .incidence-shell {
+    border-left: 1px solid #2f4266;
+    border-right: 1px solid #2f4266;
+  }
+}

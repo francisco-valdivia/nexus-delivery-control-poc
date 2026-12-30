@@ -17,6 +17,7 @@ export interface DtCard {
 
 export interface DtDetailQuickAction {
   label: string;
+  route: string;
 }
 
 export interface DtDetailViewModel {
@@ -36,6 +37,65 @@ export interface DtDetailViewModel {
   lastMovementLabel: string;
   lastMovementValue: string;
   quickActions: DtDetailQuickAction[];
+}
+
+export type TimelineStepState = 'done' | 'active' | 'pending';
+
+export interface TimelineStep {
+  title: string;
+  timestamp: string;
+  rightLabel: string;
+  state: TimelineStepState;
+}
+
+export interface DtTimelineViewModel {
+  id: string;
+  code: string;
+  client: string;
+  appointmentTitle: string;
+  appointmentDate: string;
+  appointmentStatus: string;
+  nextActionLabel: string;
+  steps: TimelineStep[];
+}
+
+export interface IncidenceOption {
+  id: string;
+  label: string;
+}
+
+export interface IncidenceViewModel {
+  id: string;
+  code: string;
+  client: string;
+  securityRisks: IncidenceOption[];
+  sheRisks: IncidenceOption[];
+}
+
+export interface CommentItem {
+  author: string;
+  text: string;
+  timestamp: string;
+}
+
+export interface ShortageItem {
+  sku: string;
+  description: string;
+  quantity: number;
+  reason: string;
+}
+
+export interface RejectionItem {
+  sku: string;
+  description: string;
+  quantity: number;
+  reason: string;
+}
+
+export interface PlaceholderModuleViewModel {
+  title: string;
+  subtitle: string;
+  message: string;
 }
 
 export interface BottomNavItem {

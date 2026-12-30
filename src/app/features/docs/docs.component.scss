@@ -1,0 +1,51 @@
+.placeholder-shell {
+  margin: 0 auto;
+  min-height: 100dvh;
+  max-width: 430px;
+  background: #15233b;
+  color: #e8f1ff;
+  padding: 1.2rem 1rem;
+}
+
+.phone-notch {
+  width: 120px;
+  height: 10px;
+  border-radius: 999px;
+  margin: 0.1rem auto 0.8rem;
+  background: #394a6c;
+}
+
+.back {
+  border: 0;
+  background: transparent;
+  color: #23d2ef;
+  font-size: 1rem;
+  padding: 0;
+}
+
+h1 {
+  margin: 1rem 0 0;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+h2 {
+  margin: 0.35rem 0 0;
+  color: #9eb4d4;
+  font-size: 1.2rem;
+}
+
+p {
+  margin-top: 1rem;
+  background: #1d304f;
+  border-radius: 12px;
+  padding: 1rem;
+  color: #c8d8ee;
+}
+
+@media (min-width: 431px) {
+  .placeholder-shell {
+    border-left: 1px solid #2f4266;
+    border-right: 1px solid #2f4266;
+  }
+}

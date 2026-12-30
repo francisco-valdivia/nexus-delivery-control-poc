@@ -1,0 +1,24 @@
+<div class="module-shell">
+  <div class="phone-notch"></div>
+  <header class="top">
+    <button class="back" type="button" (click)="goBack()"><i class="bi bi-chevron-left"></i></button>
+    <div>
+      <h1>Rechazos</h1>
+      <p>{{ title }}</p>
+    </div>
+  </header>
+
+  <section class="list" *ngIf="rejections.length; else emptyState">
+    <article class="card" *ngFor="let item of rejections">
+      <strong>{{ item.sku }} · {{ item.description }}</strong>
+      <p>Cantidad: {{ item.quantity }}</p>
+      <span>Motivo: {{ item.reason }}</span>
+    </article>
+  </section>
+
+  <ng-template #emptyState>
+    <div class="empty">No hay rechazos registrados.</div>
+  </ng-template>
+
+  <button class="cta" type="button">Registrar rechazo (dummy)</button>
+</div>

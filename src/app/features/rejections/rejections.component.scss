@@ -1,0 +1,85 @@
+.module-shell {
+  margin: 0 auto;
+  min-height: 100dvh;
+  max-width: 430px;
+  background: #15233b;
+  color: #e8f1ff;
+  padding: 1.2rem 1rem 1.4rem;
+}
+
+.phone-notch {
+  width: 120px;
+  height: 10px;
+  border-radius: 999px;
+  margin: 0.1rem auto 0.8rem;
+  background: #394a6c;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem;
+
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 800;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+    color: #9eb4d4;
+  }
+}
+
+.back {
+  border: 0;
+  background: transparent;
+  color: #23d2ef;
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+.list {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.card {
+  background: #1d304f;
+  border: 1px solid #2e466c;
+  border-radius: 12px;
+  padding: 0.75rem;
+
+  p { margin: 0.3rem 0; }
+  span { color: #9eb4d4; font-size: 0.9rem; }
+}
+
+.empty {
+  margin-top: 1rem;
+  background: #1d304f;
+  border-radius: 12px;
+  padding: 1rem;
+  color: #9eb4d4;
+}
+
+.cta {
+  margin-top: 1rem;
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  border-radius: 12px;
+  background: #16cde8;
+  color: #03273d;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+@media (min-width: 431px) {
+  .module-shell {
+    border-left: 1px solid #2f4266;
+    border-right: 1px solid #2f4266;
+  }
+}

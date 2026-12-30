@@ -36,7 +36,9 @@
   <section class="quick-actions">
     <h3>ACCIONES RÁPIDAS</h3>
     <div class="actions-grid">
-      <button type="button" *ngFor="let action of detail.quickActions">{{ action.label }}</button>
+      <button type="button" *ngFor="let action of detail.quickActions" (click)="goToQuickAction(action.route)">
+        {{ action.label }}
+      </button>
     </div>
   </section>
 
@@ -49,5 +51,7 @@
   </section>
 
   <button class="cta" type="button">Actualizar estatus / ETA</button>
-  <button class="warn" type="button"><i class="bi bi-exclamation-triangle-fill"></i> Reportar incidencia</button>
+  <button class="warn" type="button" (click)="goToIncidence()">
+    <i class="bi bi-exclamation-triangle-fill"></i> Reportar incidencia
+  </button>
 </div>

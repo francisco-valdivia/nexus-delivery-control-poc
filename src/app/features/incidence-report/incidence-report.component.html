@@ -1,0 +1,41 @@
+<p>incidence-report works!</p>
+
+<div class="incidence-shell">
+  <div class="phone-notch"></div>
+
+  <header class="top">
+    <button class="back" type="button" (click)="goBack()"><i class="bi bi-chevron-left"></i></button>
+    <div>
+      <h1>Reportar incidencia</h1>
+      <p>{{ incidence.code }} · {{ incidence.client }}</p>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-danger">RIESGOS DE SEGURIDAD</h2>
+    <div class="option-grid">
+      <label class="option-card" *ngFor="let option of incidence.securityRisks">
+        <input type="checkbox" />
+        <span>{{ option.label }}</span>
+      </label>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-warning">RIESGOS SHE</h2>
+    <div class="option-grid">
+      <label class="option-card" *ngFor="let option of incidence.sheRisks">
+        <input type="checkbox" />
+        <span>{{ option.label }}</span>
+      </label>
+    </div>
+  </section>
+
+  <section class="comments-block">
+    <h3>Comentarios</h3>
+    <textarea placeholder="Describe la situación..."></textarea>
+    <button class="attachment" type="button">+ Adjuntar evidencia</button>
+  </section>
+
+  <button class="send" type="button">Enviar incidencia</button>
+</div>
